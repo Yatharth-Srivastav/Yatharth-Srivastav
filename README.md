@@ -30,14 +30,14 @@ I’m a student developer and designer in India. I like building interfaces for 
 <summary>Recent repository activity</summary>
 
 <!-- signal:recent:start -->
-Public default branches · 64 authored commits · 0-day active streak · updated 2026-12-08 (UTC).
+Public default branches · 64 authored commits · 0-day active streak · updated 2026-12-09 (UTC).
 
 **Recently pushed projects**
 
+- [approvalprobe](https://github.com/Yatharth-Srivastav/approvalprobe) · pushed 2026-12-09
 - [orbytmax-app](https://github.com/Yatharth-Srivastav/orbytmax-app) · pushed 2026-11-27
 - [Satellite-tracker](https://github.com/Yatharth-Srivastav/Satellite-tracker) · pushed 2026-11-27
 - [claimguard](https://github.com/Yatharth-Srivastav/claimguard) · pushed 2026-11-27
-- [Yatharth-Portfolio](https://github.com/Yatharth-Srivastav/Yatharth-Portfolio) · pushed 2026-11-27
 <!-- signal:recent:end -->
 
 </details>
